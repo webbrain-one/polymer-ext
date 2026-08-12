@@ -1,3 +1,5 @@
+
+
 PolymerExt
 ===
 
@@ -63,7 +65,7 @@ By default, components will be auto init. But you can set it with `setConfig`
 
 ```js
 var PolymerExt = require('polymer-ext')
-PolymerExt.setConifg({
+PolymerExt.setConfig({
   autoInit: false
 })
 
